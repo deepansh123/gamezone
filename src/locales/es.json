@@ -1,0 +1,53 @@
+{
+"searchPlaceholder": "Buscar juegos, tarjetas regalo y mucho más",
+"games": "Juegos",
+"deals": "Ofertas",
+"platforms": "Plataformas",
+"login": "Iniciar sesión",
+"register": "Registrarse",
+
+"heroTitle": "Tu próxima aventura comienza aquí",
+"heroDescription": "Descubre increíbles ofertas de videojuegos, explora nuevos mundos y consigue tus juegos favoritos a precios inmejorables.",
+"exploreDeals": "Explorar ofertas",
+
+"popularGames": "Juegos populares",
+"bestDeals": "Descubre las mejores ofertas de videojuegos",
+"viewAll": "Ver todo",
+"buyNow": "Comprar ahora",
+"preOrder": "Reservar",
+"platform": "Plataforma",
+"region": "Región",
+"off": "DE DESCUENTO",
+
+"aboutUs": "Sobre nosotros",
+"customerSupport": "Atención al cliente",
+"helpCenter": "Centro de ayuda",
+"contactUs": "Contáctanos",
+"terms": "Términos y condiciones",
+"privacy": "Política de privacidad",
+"followUs": "Síguenos",
+"footerDescription": "Tu destino para las mejores ofertas de videojuegos y entretenimiento digital.",
+"copyright": "© 2026 GameZone. Todos los derechos reservados.",
+
+"footer": {
+  "description": "Tu destino definitivo para las mejores ofertas de videojuegos. Descubre tu próxima aventura a precios increíbles.",
+  "explore": "Explorar",
+  "allGames": "Todos los juegos",
+  "bestDeals": "Mejores ofertas",
+  "preOrders": "Reservas",
+  "newReleases": "Novedades",
+  "platforms": "Plataformas",
+  "pc": "PC",
+  "playstation": "PlayStation",
+  "xbox": "Xbox",
+  "nintendo": "Nintendo",
+  "support": "Soporte",
+  "helpCenter": "Centro de ayuda",
+  "contactUs": "Contáctanos",
+  "faqs": "Preguntas frecuentes",
+  "aboutUs": "Sobre nosotros",
+  "rights": "Todos los derechos reservados.",
+  "privacy": "Política de privacidad",
+  "terms": "Términos y condiciones"
+}
+}
