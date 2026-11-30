@@ -1,4 +1,3 @@
-// 
 import { ShoppingCart } from 'lucide-react';
 import { useTranslation } from 'react-i18next';
 import './ProductCard.scss';
@@ -41,8 +40,6 @@ const ProductCard = ({ product }) => {
         </div>
         <div className="product-pricing">
           <div>
-            {/* <strong>${product.price.toFixed(2)}</strong>
-            <del>${product.originalPrice.toFixed(2)}</del> */}
             <strong>{formatPrice(product.price)}</strong>
             <del>{formatPrice(product.originalPrice)}</del>
           </div>
