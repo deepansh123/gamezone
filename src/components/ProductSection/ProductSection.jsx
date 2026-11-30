@@ -1,6 +1,6 @@
 // import { ArrowRight } from 'lucide-react';
 import { useTranslation } from 'react-i18next';
-import products from '../data/products';
+import products from '../../data/products';
 import ProductCard from '../ProductCard/ProductCard';
 import './ProductSection.scss';
 
