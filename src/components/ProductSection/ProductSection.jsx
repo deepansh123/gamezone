@@ -16,10 +16,6 @@ return (
         <span className='section-label'>{t('popularGames')}</span>
         <h2>{t('bestDeals')}</h2>
       </div>
-      {/* <a href='#games' className='view-all-button'>
-        {t('viewAll')}
-        <ArrowRight size={17} />
-      </a> */}
     </div>
     {/* Product grid */}
     <div className='product-grid'>
