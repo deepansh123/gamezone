@@ -40,19 +40,7 @@ return (
 
     </div>
     {/* Hero video */}
-    <div className='hero-media'>
-      {/* <video
-        className='hero-video'
-        autoPlay
-        muted
-        loop
-        playsInline
-        preload='metadata'
-        poster='https://images.unsplash.com/photo-1542751371-adc38448a05e?w=1200'
-      >
-        <source src='/assets/hero-video.mp4' type='video/mp4' />
-      </video> */}
-      
+    <div className='hero-media'>    
       <iframe
         className='hero-video'
         src='https://www.youtube.com/embed/QdBZY2fkU-0?autoplay=1&mute=1&loop=1&playlist=QdBZY2fkU-0&controls=0&rel=0'
